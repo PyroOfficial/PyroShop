@@ -1,0 +1,15 @@
+name: PyroShop
+version: 1.0.0
+main: com.pyro.pyroshop.PyroShop
+api-version: '26.3'
+author: PyroOfficial
+description: Pyro SMP level-based shop
+
+commands:
+  shop:
+    description: Opens the Pyro Shop
+    usage: /shop
+
+  pyroshop:
+    description: PyroShop administration
+    usage: /pyroshop
